@@ -1,0 +1,6 @@
+data/reviews.csv
+__pycache__/
+.pytest_cache/
+.env
+*.py.bak
+.vscode/
